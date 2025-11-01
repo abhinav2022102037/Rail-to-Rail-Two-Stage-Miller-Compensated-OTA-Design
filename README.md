@@ -1,0 +1,1 @@
+A Rail-to-Rail Two-stage Miller Compensated OTA has been designed in TSMC 180nm technology. The design uses both NMOS and PMOS as input transistors in the first stage to achieve constant gm across the input, within 0.2V of VDD and GND. It is followed by current summing folded cascode. In the second stage, CS amplifier has been used with miller compensation.
